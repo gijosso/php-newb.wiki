@@ -4,12 +4,18 @@ A Symfony project created on June 14, 2017, 4:28 pm.
 **Available at : http://127.0.0.1:8080**
 
 ### Init projet:
-$ git clone https://GrasQuentin@bitbucket.org/GrasQuentin/news.git $ cd news/ $ composer update $ php bin/console doctrine:database:create $ php bin/console doctrine:schema:update --force
+$ git clone https://GrasQuentin@bitbucket.org/GrasQuentin/news.git
+$ cd news/ $ composer update
+$ php bin/console doctrine:database:create
+$ php bin/console doctrine:schema:update --force
 
 ### Run
 $ php bin/console server:run
 
-### Testing Create a database : dbname: testDB user: root
+### Testing Create a database: 
+dbname: testDB
+user: root
+
 $ wget https://phar.phpunit.de/phpunit-6.1.phar
 $ chmod +x phpunit-6.1.phar
 $ sudo mv phpunit-6.1.phar /usr/local/bin/phpunit
