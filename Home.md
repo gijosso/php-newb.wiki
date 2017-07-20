@@ -16,9 +16,11 @@ $ sudo mv phpunit-6.1.phar /usr/local/bin/phpunit
 $ phpunit --version
 $ phpunit
 
+***
 
+## Run with Docker Download and install Docker
+https://www.docker.com
 
-## Run with Docker Download and install Docker : https://www.docker.com
 ### Init project :
 $ cd docker
 $ docker-composer up -d
