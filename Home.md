@@ -4,7 +4,7 @@ A Symfony project created on June 14, 2017, 4:28 pm.
 **Available at : http://127.0.0.1:8080**
 
 ### Init projet:
-$ git clone https://GrasQuentin@bitbucket.org/GrasQuentin/news.git
+$ git clone https://github.com/TheTastyWaffle/NEWB.git
 $ cd news/ $ composer update
 $ php bin/console doctrine:database:create
 $ php bin/console doctrine:schema:update --force
